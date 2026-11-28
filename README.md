@@ -17,7 +17,7 @@ ystart is the imaginary limit at the bottom of the image to be produced. yend is
 height and width are the vertical and horizontal pixel lengths of the image to be produced.
 
 NEW!
-====
+----
 
 For a simple browser based form with image navigation and zoom, use qwen3827bredjuliaform.* with PHP, Apache, ffmpeg installed and the whitelisted commands service here - https://github.com/FastAsChuff/Whitelisted-Shell-Commands-Via-Socket
 
@@ -29,4 +29,4 @@ Make a directory /var/www/julia/ for the copyjulia.sh and redjulia.bin files.
 
 Make both these directories read/writable by www-data.
 
-Visit at localhost/julia/qwen3827bredjuliaform.php in the browser.
+Visit at localhost/julia/qwen3827bredjuliaform.htm in the browser.
